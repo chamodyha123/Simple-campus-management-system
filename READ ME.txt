@@ -1,0 +1,11 @@
+Instructions for the Recipient
+
+Extract the .zip into their htdocs folder (for XAMPP).
+
+Open phpMyAdmin → Create a new database campus.
+
+Import my .sql file into the new database.
+
+Edit config.php if needed (username = root/password = 1234).
+
+Start Apache + MySQL and open the project in the browser.
